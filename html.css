@@ -10,7 +10,32 @@ nav {
     padding: 12px 0;
     font-size: 16px;
     font-weight: bold;
+     margin-bottom: 30px;
 }
 h2 {
     color: rgb(19, 64, 245);
+}
+#about p {
+    text-align: left;
+}
+#about figure {
+    text-align: right;
+}
+#about figure img {
+    width: 200px;
+    height: 200px;
+}
+.aboutme {
+    background-color: rgb(176, 178, 180);
+}
+#skills {
+    background-color: rgb(176, 178, 180);
+}
+#contact {
+    background-color: rgb(176, 178, 180);
+}
+footer {
+    text-align: center;
+    background-color: black;
+    color: aliceblue;
 }
