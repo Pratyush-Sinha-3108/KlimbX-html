@@ -1,0 +1,16 @@
+header {
+    text-align: center;
+    background-color:blue;
+    color: aliceblue;
+    padding: 35px 20px;
+}
+nav {
+    text-align: center;
+    background-color: none;
+    padding: 12px 0;
+    font-size: 16px;
+    font-weight: bold;
+}
+h2 {
+    color: rgb(19, 64, 245);
+}
