@@ -1,4 +1,4 @@
-In this Assignment and program,
+- In this Assignment and program,
 I have completed the following: 
 1) HTML 
 2) CSS
