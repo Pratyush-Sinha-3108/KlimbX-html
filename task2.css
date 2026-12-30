@@ -1,0 +1,14 @@
+
+fieldset {
+    color: black;
+    background-color:rgb(162, 176, 186);
+}
+legend {
+    background-color: white;
+    color: black;
+    padding: 2px;
+}
+p {
+    background-color: rgba(130, 138, 142, 0.498);
+    width: 200px;
+}
