@@ -2,6 +2,7 @@
 fieldset {
     color: black;
     background-color:rgb(162, 176, 186);
+    border: 3px solid black;
 }
 legend {
     background-color: white;
