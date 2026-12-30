@@ -12,4 +12,9 @@ legend {
 p {
     background-color: rgba(130, 138, 142, 0.498);
     width: 200px;
+    border: 0.1px solid black;
+    padding: 2px;
+}
+::placeholder{
+    color: black;
 }
